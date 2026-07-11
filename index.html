@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recharge with Rachael | Mobile Massage Therapy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(to bottom, #3A2E2A, #4A3A36);
+        }
+        
+        .service-item {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .service-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .nav-button {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-button:hover {
+            background-color: #F8C1C8;
+            color: #3A2E2A;
+            transform: translateY(-2px);
+        }
+        
+        .form-input {
+            min-height: 52px;
+        }
+    </style>
+</head>
+<body class="bg-[#F9F5F3] text-[#3A2E2A] leading-relaxed">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-x-4">
+                <div class="heading-font text-3xl tracking-tight font-medium">Recharge with Rachael</div>
+            </div>
+            
+            <!-- 4 Navigation Buttons -->
+            <div class="hidden md:flex items-center gap-x-3 text-sm">
+                <a href="#kids" 
+                   class="nav-button bg-[#3A2E2A] text-white px-5 py-3 rounded-3xl font-medium text-sm">Kids Parties</a>
+                <a href="#services" 
+                   class="nav-button bg-[#3A2E2A] text-white px-5 py-3 rounded-3xl font-medium text-sm">Massage Prices</a>
+                <a href="#about" 
+                   class="nav-button bg-[#3A2E2A] text-white px-5 py-3 rounded-3xl font-medium text-sm">More Info</a>
+                <a href="#book" 
+                   class="nav-button bg-[#3A2E2A] text-white px-5 py-3 rounded-3xl font-medium text-sm">Book Now</a>
+            </div>
+            
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/share/1BnJ9TrnEm/" target="_blank" 
+               class="flex items-center gap-x-2 text-[#3A2E2A] hover:text-pink-600 transition-colors">
+                <i class="fab fa-facebook-f text-2xl"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg text-white py-28 md:py-32">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="uppercase tracking-[4px] text-pink-200 text-sm font-medium mb-6">Professional Mobile Massage</div>
+            <h1 class="heading-font text-5xl md:text-7xl font-medium leading-none">Recharge with Rachael</h1>
+            <p class="mt-4 text-xl md:text-2xl text-white/90">Sunderland, Gateshead &amp; Newcastle</p>
+            
+            <div class="mt-10 max-w-xl mx-auto">
+                <p class="text-lg md:text-xl">Mobile — We Come To You</p>
+                <p class="mt-6 text-lg leading-relaxed">Relax. Rejuvenate. Restore.</p>
+                <p class="mt-6 text-white/80">Trusted mobile massage in Sunderland, Gateshead &amp; Newcastle — expert treatments and the convenience of having wellness come to your door.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-x-8 gap-y-4 mt-12 text-sm">
+                <div class="flex items-center gap-x-3">
+                    <span class="text-emerald-300">✔</span>
+                    <span>Qualified Masseuse For over two years</span>
+                </div>
+                <div class="flex items-center gap-x-3">
+                    <span class="text-emerald-300">✔</span>
+                    <span>Local Service: Sunderland, Gateshead, Newcastle</span>
+                </div>
+            </div>
+            
+            <a href="#book" class="mt-12 inline-block bg-white text-[#3A2E2A] font-semibold px-10 py-5 rounded-3xl text-lg hover:shadow-2xl transition-all">Book Your Massage Now</a>
+        </div>
+    </header>
+
+    <!-- SERVICES / PRICE LIST -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="uppercase text-xs tracking-widest bg-pink-100 text-pink-700 px-6 py-3 rounded-3xl">PRICE LIST</span>
+                <h2 class="heading-font text-5xl mt-6 font-medium">Expert Mobile Massage Services</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- MASSAGE -->
+                <div class="service-item bg-white border border-pink-100 p-10 rounded-3xl">
+                    <h3 class="text-2xl font-medium mb-6 border-b pb-4">MASSAGE</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between">
+                            <div>Back massage (30m)</div>
+                            <div class="font-mono">£27</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Back, neck and shoulder (45m)</div>
+                            <div class="font-mono">£37</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Back and back of legs (30m)</div>
+                            <div class="font-mono">£27</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Indian head massage (30m)</div>
+                            <div class="font-mono">£27</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Indian head massage (45m)</div>
+                            <div class="font-mono">£36</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Full body massage (60m)</div>
+                            <div class="font-mono">£45</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Head to toe massage (90m)</div>
+                            <div class="font-mono">£64</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FACIAL -->
+                <div class="service-item bg-white border border-pink-100 p-10 rounded-3xl">
+                    <h3 class="text-2xl font-medium mb-6 border-b pb-4">FACIAL TREATMENT</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between">
+                            <div>Basic Facial Treatment (30m)</div>
+                            <div class="font-mono">£28</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Luxury facial (60m)</div>
+                            <div class="font-mono">£42</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Express facial with back neck and shoulder massage (60m)</div>
+                            <div class="font-mono">£45</div>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>Luxury facial with back neck and shoulder massage (90m)</div>
+                            <div class="font-mono">£66</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ADD ON -->
+            <div class="mt-10">
+                <div class="service-item bg-white border border-pink-100 p-10 rounded-3xl max-w-md mx-auto">
+                    <h3 class="text-2xl font-medium mb-6 text-center">ADD ON</h3>
+                    <div class="flex justify-between items-center text-lg">
+                        <div>Add 15 minute treatment to any treatment listed above<br><span class="text-sm text-zinc-500">(personalised to your choice)</span></div>
+                        <div class="font-mono text-2xl">£10</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Brazilian Lymphatic Drainage -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-medium mb-6">BRAZILIAN LYMPHATIC DRAINAGE</h3>
+                <div class="grid md:grid-cols-3 gap-6 text-sm">
+                    <div class="bg-white border border-pink-100 p-8 rounded-3xl">
+                        60 minutes (target areas) — <span class="font-mono">£55</span>
+                    </div>
+                    <div class="bg-white border border-pink-100 p-8 rounded-3xl">
+                        90 minutes full body drainage — <span class="font-mono">£85</span>
+                    </div>
+                    <div class="bg-white border border-pink-100 p-8 rounded-3xl">
+                        Abdomen and back — <span class="font-mono">£35</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAMper PARTIES -->
+    <section id="kids" class="py-24 bg-emerald-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="uppercase text-xs tracking-widest bg-emerald-100 text-emerald-700 px-6 py-3 rounded-3xl">PAMPER PARTIES</span>
+                <h2 class="heading-font text-5xl mt-6 font-medium">Mobile Pamper Parties</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Kids -->
+                <div class="bg-white rounded-3xl p-10">
+                    <h3 class="text-2xl font-medium mb-6">Kids Pamper Party Features</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Hair styling &amp; braiding</li>
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Fun nail painting</li>
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Makeup</li>
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Party games &amp; activities</li>
+                    </ul>
+                    <div class="mt-8 text-sm">
+                    <strong>£20 per child</strong>
+                    </div>
+                    <a href="#book" class="mt-8 block w-full py-4 bg-emerald-600 text-white text-center rounded-3xl font-medium">Enquire About a Kids Party</a>
+                </div>
+                
+                <!-- Adult -->
+                <div class="bg-white rounded-3xl p-10">
+                    <h3 class="text-2xl font-medium mb-6">Adult Pamper Party Features</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> One half hour treatment per person</li>
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Bottle of prosecco</li>
+                        <li class="flex gap-x-4"><span class="text-emerald-500 mt-1">✦</span> Snacks</li>
+                    </ul>
+                    <div class="mt-8 text-sm">
+                        <strong>£20 per person</strong>
+                    </div>
+                    <a href="#book" class="mt-8 block w-full py-4 bg-emerald-600 text-white text-center rounded-3xl font-medium">Enquire About an Adult Party</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-[#F9F5F3]">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="heading-font text-5xl font-medium text-center">Why Choose Recharge with Rachael?</h2>
+            
+            <div class="mt-16 grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-white rounded-3xl p-10 h-full">
+                        <div class="uppercase text-xs tracking-widest text-pink-600 mb-4">EXPERIENCE</div>
+                        <p class="text-lg">Qualified Masseuse For over two years</p>
+                        <div class="mt-8 text-sm leading-relaxed text-zinc-600">
+                            Professional mobile massage therapist serving the North East with dedication and care.
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="bg-white rounded-3xl p-10 h-full">
+                        <div class="uppercase text-xs tracking-widest text-pink-600 mb-4">CONVENIENCE</div>
+                        <p class="text-lg">Mobile — We Come To You</p>
+                        <div class="mt-8 text-sm leading-relaxed text-zinc-600">
+                            Enjoy expert treatments in the comfort and privacy of your own home, office or hotel in Sunderland, Gateshead &amp; Newcastle.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="max-w-xl mx-auto text-lg">Trusted mobile massage in Sunderland, Gateshead &amp; Newcastle — expert treatments and the convenience of having wellness come to your door.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREAS -->
+    <section id="areas" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl font-medium">Service Areas</h2>
+            <div class="mt-8 inline-flex flex-wrap justify-center gap-x-8 gap-y-4 text-lg">
+                <div class="bg-pink-50 px-8 py-4 rounded-3xl">Sunderland</div>
+                <div class="bg-pink-50 px-8 py-4 rounded-3xl">Gateshead</div>
+                <div class="bg-pink-50 px-8 py-4 rounded-3xl">Newcastle</div>
+            </div>
+            <p class="mt-8 text-zinc-600">And surrounding areas</p>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section id="book" class="py-28 bg-[#3A2E2A] text-white">
+        <div class="max-w-2xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-5xl font-medium">Book Your Recharge Session</h2>
+                <p class="mt-4 text-white/70">Fill out the form below. Your request will be sent directly to Rachael.</p>
+            </div>
+            
+            <form id="contactForm" action="https://formspree.io/f/xjgqqgve" method="POST" class="space-y-8">
+                <div>
+                    <label class="block text-xs tracking-widest mb-2 text-white/70">FULL NAME</label>
+                    <input type="text" name="name" required placeholder="Your full name" 
+                           class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs tracking-widest mb-2 text-white/70">PHONE NUMBER</label>
+                        <input type="tel" name="phone" required placeholder="Phone number" 
+                               class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs tracking-widest mb-2 text-white/70">EMAIL ADDRESS</label>
+                        <input type="email" name="email" required placeholder="Your email" 
+                               class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs tracking-widest mb-2 text-white/70">HOW MANY PEOPLE?</label>
+                        <select name="people" required 
+                                class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                            <option value="">Select number</option>
+                            <option value="1">Just me (1)</option>
+                            <option value="2">2 people</option>
+                            <option value="3">3 people</option>
+                            <option value="4">4 people</option>
+                            <option value="5+">5 or more</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs tracking-widest mb-2 text-white/70">LOCATION</label>
+                        <input type="text" name="location" required placeholder="e.g. Sunderland, home address" 
+                               class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-xs tracking-widest mb-2 text-white/70">PREFERRED TREATMENT</label>
+                    <select name="treatment" required 
+                            class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                        <option value="">Select a treatment</option>
+                        <option value="Back massage 30m">Back massage (30m) - £27</option>
+                        <option value="Back neck shoulder 45m">Back, neck and shoulder (45m) - £37</option>
+                        <option value="Back and back of legs 30m">Back and back of legs (30m) - £27</option>
+                        <option value="Indian head massage 30m">Indian head massage (30m) - £27</option>
+                        <option value="Indian head massage 45m">Indian head massage (45m) - £36</option>
+                        <option value="Full body massage 60m">Full body massage (60m) - £45</option>
+                        <option value="Head to toe massage 90m">Head to toe massage (90m) - £64</option>
+                        <option value="Basic Facial 30m">Basic Facial Treatment (30m) - £28</option>
+                        <option value="Luxury facial 60m">Luxury facial (60m) - £42</option>
+                        <option value="Express facial 60m">Express facial with back neck and shoulder (60m) - £45</option>
+                        <option value="Luxury facial 90m">Luxury facial with back neck and shoulder (90m) - £66</option>
+                        <option value="Brazilian Lymphatic 60m">Brazilian Lymphatic Drainage 60m - £55</option>
+                        <option value="Brazilian Lymphatic 90m">Brazilian Lymphatic Drainage 90m - £85</option>
+                        <option value="Kids Pamper Party">Kids Pamper Party - £20pp</option>
+                        <option value="Adult Pamper Party">Adult Pamper Party - £20pp</option>
+                    </select>
+                </div>
+                
+                <div>
+<label class="block text-xs tracking-widest mb-2 text-white/70">PREFERRED DATE &amp; TIME</label>
+                    <input type="text" name="datetime" required placeholder="e.g. Next Friday at 6pm" 
+                           class="form-input w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white">
+                </div>
+                
+                <div>
+                    <label class="block text-xs tracking-widest mb-2 text-white/70">ADDITIONAL NOTES</label>
+                    <textarea name="notes" rows="4" placeholder="Any special requests, allergies, or other details..." 
+                              class="w-full bg-white/10 border border-white/30 focus:border-pink-400 rounded-3xl px-8 py-6 outline-none text-white resize-y min-h-[120px]"></textarea>
+                </div>
+                
+                <button type="submit" 
+                        class="w-full py-8 bg-[#F8C1C8] hover:bg-pink-200 text-[#3A2E2A] font-semibold text-xl rounded-3xl transition-all mt-6">
+                    SEND BOOKING REQUEST
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2C2421] text-white/60 py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center mb-8">
+                <div class="flex items-center gap-x-3">
+                                   <span class="heading-font text-2xl text-white">Recharge with Rachael</span>
+                </div>
+            </div>
+            <p class="text-sm">Professional mobile massage — Sunderland, Gateshead &amp; Newcastle</p>
+            <p class="mt-8 text-xs">© Recharge with Rachael • All treatments delivered with care and professionalism</p>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        
+        form.addEventListener('submit', function(e) {
+            setTimeout(() => {
+                alert("Thank you! Your booking request has been sent successfully to Rachael. She will contact you shortly.");
+            }, 600);
+        });
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href').substring(1);
+                const target = document.getElementById(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
